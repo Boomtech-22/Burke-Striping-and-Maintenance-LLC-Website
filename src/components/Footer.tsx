@@ -1,6 +1,6 @@
 import { Phone, Mail, MapPin, Clock } from 'lucide-react';
 import { PageId } from '../types';
-import { BUSINESS_INFO, NAV_ITEMS, SERVICES } from '../data/siteContent';
+import { BUSINESS_INFO, IMAGES, NAV_ITEMS, SERVICES } from '../data/siteContent';
 
 interface FooterProps {
   onNavigate: (page: PageId, preselectedService?: string) => void;
@@ -16,9 +16,16 @@ export function Footer({ onNavigate }: FooterProps) {
             <button
               type="button"
               onClick={() => onNavigate('home')}
-              className="font-display text-xl font-bold text-white tracking-tight hover:text-yellow-400 transition-colors text-left cursor-pointer"
+              className="flex items-center gap-3.5 text-left group cursor-pointer"
             >
-              {BUSINESS_INFO.legalName}
+              <img
+                src={IMAGES.logo}
+                alt="Burke Striping and Maintenance, LLC official logo"
+                className="w-16 h-16 rounded-md object-contain bg-black border border-zinc-800 shrink-0"
+              />
+              <span className="font-display text-lg font-bold text-white tracking-tight group-hover:text-yellow-400 transition-colors">
+                {BUSINESS_INFO.legalName}
+              </span>
             </button>
             <p className="text-sm text-zinc-400 leading-relaxed max-w-sm">
               Delivering durable parking lot striping, thermoplastic roadway

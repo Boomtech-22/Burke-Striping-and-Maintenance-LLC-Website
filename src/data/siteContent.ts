@@ -75,15 +75,32 @@ export const NAV_ITEMS: NavItem[] = [
 ];
 
 export const IMAGES = {
-  heroLot: '/src/assets/images/hero_parking_lot_striping_1797011134104.jpg',
+  logo: '/assets/aistudio/image_7c7052bd.png',
+  heroLot: '/assets/aistudio/commercial_lot_trailer.png',
+  adaParkingLot: '/assets/aistudio/image_cac508dd.png',
+  striperLot: '/assets/aistudio/image_8b8af824.png',
+  drivewaySealcoat: '/assets/aistudio/image_ae373c15.png',
+  crewPortrait: '/assets/aistudio/image_f9335508.png',
+  sealcoatTankPortrait: '/assets/aistudio/image_425b22a8.png',
+  beforeDriveway: '/assets/aistudio/image_42750d03.png',
+  afterDriveway: '/assets/aistudio/image_d0c0928b.png',
   thermoplasticRoad:
     '/src/assets/images/service_thermoplastic_road_1797011133658.jpg',
-  sealcoatingLot:
-    '/src/assets/images/service_sealcoating_asphalt_1797011134092.jpg',
   asphaltPatching:
     '/src/assets/images/service_asphalt_patching_1797011134434.jpg',
-  crewEquipment: '/src/assets/images/about_crew_equipment_1797011134870.jpg',
-  adaCrosswalk: '/src/assets/images/gallery_ada_crosswalk_1797011135232.jpg',
+};
+
+export const BEFORE_AFTER_SEALCOAT = {
+  title: 'Private Driveway Sealcoating Transformation',
+  location: 'Before & After Field Work',
+  description:
+    'Weathered, oxidized asphalt with surface cracking transformed with thorough prep and protective sealcoating for a deep, uniform finish.',
+  beforeImage: IMAGES.beforeDriveway,
+  beforeAlt:
+    'Before sealcoating: faded grey cracked asphalt driveway with Burke Striping truck parked alongside',
+  afterImage: IMAGES.afterDriveway,
+  afterAlt:
+    'After sealcoating: freshly sealed deep black smooth asphalt driveway',
 };
 
 export const SERVICES: ServiceItem[] = [
@@ -96,16 +113,16 @@ export const SERVICES: ServiceItem[] = [
     summary:
       'Precision line striping for commercial parking areas, driveways, and roadways designed to improve traffic flow, vehicle capacity, and pedestrian safety.',
     details:
-      'Faded or poorly laid-out lines create confusion and congestion. Using modern airless striping equipment and crisp traffic coatings, we lay out and refresh parking stalls, directional arrows, fire lanes, and loading zones with clean geometric alignment.',
+      'Faded or poorly laid-out lines create confusion and congestion. Using commercial airless striping equipment and crisp traffic coatings, we lay out and refresh parking stalls, directional arrows, ADA spaces, and loading zones with clean geometric alignment.',
     applications: [
       'New parking lot layout and re-striping over fresh sealcoat',
-      'ADA accessible parking stalls, access aisles, and blue markings',
+      'ADA accessible parking stalls, access aisles, and symbols',
       'Fire lane curbs, no-parking zones, and pedestrian crosswalks',
       'Directional arrows, stop bars, and commercial traffic flow markings',
     ],
-    image: IMAGES.heroLot,
+    image: IMAGES.adaParkingLot,
     imageAlt:
-      'Freshly striped commercial asphalt parking lot with crisp white stalls and construction yellow crosswalk markings',
+      'Freshly striped commercial parking lot with crisp white stalls and ADA accessible parking markings by Burke Striping',
   },
   {
     id: 'thermoplastic-striping',
@@ -139,13 +156,13 @@ export const SERVICES: ServiceItem[] = [
       'Unsealed asphalt dries out, oxidizes in the Georgia sun, and allows moisture to seep into the base. Sealcoating forms a tough, weather-resistant barrier across commercial lots and drives, extending pavement lifespan and creating a clean backdrop for bright new striping.',
     applications: [
       'Surface cleaning and preparation prior to sealer application',
-      'Uniform protective sealcoating across commercial parking lots',
+      'Uniform protective sealcoating across commercial lots and driveways',
       'Protection against sun oxidation, rain intrusion, and surface raveling',
       'Rich, dark finish that enhances property curb appeal',
     ],
-    image: IMAGES.sealcoatingLot,
+    image: IMAGES.drivewaySealcoat,
     imageAlt:
-      'Freshly sealcoated smooth black commercial asphalt parking lot beside clean concrete curbs',
+      'Freshly sealcoated smooth black asphalt driveway protected with caution tape',
   },
   {
     id: 'asphalt-maintenance-crack-sealing',
@@ -163,9 +180,9 @@ export const SERVICES: ServiceItem[] = [
       'Trip-hazard reduction along walkways and parking lanes',
       'Scheduled upkeep for commercial and multi-tenant lots',
     ],
-    image: IMAGES.crewEquipment,
+    image: IMAGES.striperLot,
     imageAlt:
-      'Pavement maintenance crew operating commercial airless striping and maintenance equipment on dark asphalt',
+      'Commercial parking lot sealcoated and freshly striped with Burke Striping airless line striper in foreground',
   },
   {
     id: 'asphalt-concrete-patching',
@@ -191,27 +208,78 @@ export const SERVICES: ServiceItem[] = [
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
-    id: 'commercial-lot-layout',
-    title: 'Commercial Parking Lot Striping & Crosswalk Layout',
+    id: 'commercial-lot-trailer-project',
+    title: 'Full Commercial Lot Sealcoating & Re-Striping',
     category: 'striping',
-    categoryLabel: 'Parking Lot Striping',
-    surfaceType: 'Sealcoated Commercial Asphalt',
+    categoryLabel: 'Asphalt Striping',
+    surfaceType: 'Sealcoated Commercial Lot',
     description:
-      'Full stall striping paired with construction-yellow crosswalk bars, directional enter/exit legends, and crisp island border lines for clear traffic circulation.',
+      'Expansive commercial parking lot completed with fresh dark asphalt sealcoat, bright white parking stalls, striped safety islands, and directional traffic arrows.',
     highlights: [
-      'High-contrast white parking stalls',
-      'Yellow pedestrian crossing bar pattern',
-      'Directional lane arrows and entry/exit markings',
+      'Clean white stall layout and hatched safety zones',
+      'Fresh directional arrows guiding lot circulation',
+      'Completed on site by our Broxton striping rig',
     ],
     image: IMAGES.heroLot,
     imageAlt:
-      'Wide view of a newly striped commercial asphalt parking lot with yellow crosswalks and white stalls',
+      'Freshly sealcoated and striped commercial parking lot with the Burke Striping and Maintenance truck and trailer on site',
+  },
+  {
+    id: 'ada-parking-lot-layout',
+    title: 'ADA Accessible Parking Stalls & Striping Layout',
+    category: 'ada',
+    categoryLabel: 'ADA Compliance',
+    surfaceType: 'Commercial Parking Area',
+    description:
+      'Freshly striped commercial lot featuring bright white accessible parking symbols, hatched access aisles, and uniform stall alignment alongside concrete wheel stops.',
+    highlights: [
+      'Crisp accessible parking stencil and hatched aisle',
+      'High-contrast white stall striping',
+      'Clean edge alignment along perimeter curbing',
+    ],
+    image: IMAGES.adaParkingLot,
+    imageAlt:
+      'Completed commercial parking lot with crisp white stalls and ADA accessible stall marking',
+  },
+  {
+    id: 'church-commercial-striper-job',
+    title: 'Sealcoated Lot & Airless Line Striping Application',
+    category: 'striping',
+    categoryLabel: 'Asphalt Striping',
+    surfaceType: 'Commercial & Institutional Lot',
+    description:
+      'Fresh crack-sealed and sealcoated parking lot striped cleanly with our commercial airless line-striping machine for sharp, uniform stall boundaries.',
+    highlights: [
+      'Crack-filled and freshly sealcoated base',
+      'Razor-sharp white lane and stall lines',
+      'Consistent spacing across main and side aisles',
+    ],
+    image: IMAGES.striperLot,
+    imageAlt:
+      'Newly sealcoated parking lot with fresh white stripes and airless line striper in foreground',
+  },
+  {
+    id: 'driveway-sealcoating-finish',
+    title: 'Protective Asphalt Driveway Sealcoating',
+    category: 'sealcoating',
+    categoryLabel: 'Sealcoating',
+    surfaceType: 'Asphalt Driveway',
+    description:
+      'Uniform protective sealcoating applied across a long curved asphalt driveway, cordoned off with caution tape during curing to ensure a clean, durable finish.',
+    highlights: [
+      'Full-length protective bitumen coat',
+      'Clean edge work along grass shoulders',
+      'Blocked off cleanly during cure window',
+    ],
+    image: IMAGES.drivewaySealcoat,
+    imageAlt:
+      'Freshly sealcoated dark curved asphalt driveway marked with yellow caution tape',
   },
   {
     id: 'thermoplastic-crosswalk-roadway',
     title: 'Thermoplastic Double-Yellow & Crosswalk Markings',
     category: 'thermoplastic',
-    categoryLabel: 'Thermoplastic Markings',
+    categoryLabel: 'Thermoplastic',
     surfaceType: 'High-Traffic Roadway Asphalt',
     description:
       'Thick, high-visibility yellow centerline and white pedestrian crosswalk bars designed to hold crisp edges under continuous roadway vehicle traffic.',
@@ -225,44 +293,10 @@ export const GALLERY_ITEMS: GalleryItem[] = [
       'Thermoplastic yellow double centerlines and white pedestrian crosswalk stripes on asphalt roadway',
   },
   {
-    id: 'protective-lot-sealcoating',
-    title: 'Commercial Lot Asphalt Sealcoating & Re-Striping',
-    category: 'sealcoating',
-    categoryLabel: 'Sealcoating',
-    surfaceType: 'Commercial Parking Surface',
-    description:
-      'Smooth, uniform dark sealcoat application sealing oxidized asphalt against UV exposure and moisture, finished with fresh white stall lines and traffic arrows.',
-    highlights: [
-      'Even protective bitumen coat',
-      'Clean edge work along concrete curbs',
-      'Fresh directional arrows and numbered stalls',
-    ],
-    image: IMAGES.sealcoatingLot,
-    imageAlt:
-      'Freshly sealcoated black commercial parking lot bordered by concrete curbing',
-  },
-  {
-    id: 'ada-accessible-zone',
-    title: 'ADA Accessible Parking Stalls & Safety Hatching',
-    category: 'ada',
-    categoryLabel: 'ADA Compliance',
-    surfaceType: 'Accessible Curb Ramp Zone',
-    description:
-      'Clear ADA accessible stalls with crisp blue-and-white symbols and diagonal yellow-and-white access aisle striping aligned to concrete curb ramps.',
-    highlights: [
-      'Crisp blue & white accessibility symbols',
-      'Diagonal safety access aisle hatching',
-      'Flush sidewalk ramp alignment',
-    ],
-    image: IMAGES.adaCrosswalk,
-    imageAlt:
-      'Freshly painted ADA accessible parking stalls and diagonal yellow-and-white safety aisle',
-  },
-  {
     id: 'flush-asphalt-patch',
     title: 'Saw-Cut Commercial Driveway Patch Repair',
     category: 'repair',
-    categoryLabel: 'Surface Repair',
+    categoryLabel: 'Asphalt & Concrete Repair',
     surfaceType: 'Asphalt & Concrete Transition',
     description:
       'Squared saw-cut excavation and compacted asphalt patch restoring a smooth, hazard-free driving surface along an adjacent concrete slab.',
@@ -274,23 +308,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     image: IMAGES.asphaltPatching,
     imageAlt:
       'Precision rectangular asphalt patch repair sitting flush beside concrete pavement',
-  },
-  {
-    id: 'airless-line-application',
-    title: 'Precision Airless Line Striping Application',
-    category: 'striping',
-    categoryLabel: 'Parking Lot Striping',
-    surfaceType: 'Commercial Asphalt Lot',
-    description:
-      'Dedicated airless striping machinery laying down uniform, straight parking lines across expansive commercial asphalt surfaces.',
-    highlights: [
-      'Uniform paint film thickness',
-      'Sharp, consistent line edges',
-      'Efficient commercial lot coverage',
-    ],
-    image: IMAGES.crewEquipment,
-    imageAlt:
-      'Crew member operating an airless striping machine painting straight white parking lot lines',
   },
 ];
 
@@ -369,8 +386,8 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     title: 'How Asphalt Sealcoating Protects Commercial Lots from Sun and Water',
     excerpt:
       'Unsealed asphalt ages quickly under Georgia sun and heavy rain. Learn how timely sealcoating creates a protective barrier and prepares your lot for crisp striping.',
-    image: IMAGES.sealcoatingLot,
-    imageAlt: 'Freshly sealcoated black asphalt parking lot beside concrete curbing',
+    image: IMAGES.drivewaySealcoat,
+    imageAlt: 'Freshly sealcoated smooth black asphalt driveway beside green turf',
     sections: [
       {
         heading: 'Why Bare Asphalt Deteriorates',
@@ -447,8 +464,8 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     title: 'Designing Safe Parking Lot Flow, Crosswalks, and Accessible Stalls',
     excerpt:
       'Clear markings do more than look sharp—they guide drivers, protect pedestrians, and keep accessible stalls and fire lanes clear.',
-    image: IMAGES.adaCrosswalk,
-    imageAlt: 'Freshly striped ADA accessible parking stalls with yellow and white safety hatching',
+    image: IMAGES.adaParkingLot,
+    imageAlt: 'Freshly striped commercial parking lot with white stalls and ADA accessible parking markings',
     sections: [
       {
         heading: 'Guiding Traffic Without Confusion',

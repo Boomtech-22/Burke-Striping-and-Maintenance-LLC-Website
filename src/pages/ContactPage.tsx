@@ -1,6 +1,6 @@
 import { MapPin, Phone, Mail, Clock } from 'lucide-react';
 import { PageId } from '../types';
-import { BUSINESS_INFO } from '../data/siteContent';
+import { BUSINESS_INFO, IMAGES } from '../data/siteContent';
 import { EstimateForm } from '../components/EstimateForm';
 import { CostEstimator } from '../components/CostEstimator';
 
@@ -47,14 +47,21 @@ export function ContactPage({
             {/* Contact Details Column */}
             <div className="lg:col-span-5 space-y-6">
               <div className="bg-zinc-950 text-white rounded-lg p-6 sm:p-8 space-y-6">
-                <div className="space-y-2">
-                  <h2 className="font-display text-2xl font-bold">
-                    {BUSINESS_INFO.legalName}
-                  </h2>
-                  <p className="text-sm text-zinc-300 leading-relaxed">
-                    Serving commercial properties, local businesses, and
-                    roadways from Broxton, Georgia.
-                  </p>
+                <div className="flex items-center gap-4">
+                  <img
+                    src={IMAGES.logo}
+                    alt="Burke Striping and Maintenance, LLC official logo"
+                    className="w-20 h-20 rounded-md object-contain bg-black border border-zinc-800 shrink-0"
+                  />
+                  <div className="space-y-1.5">
+                    <h2 className="font-display text-xl sm:text-2xl font-bold">
+                      {BUSINESS_INFO.legalName}
+                    </h2>
+                    <p className="text-sm text-zinc-300 leading-relaxed">
+                      Serving commercial properties, local businesses, and
+                      roadways from Broxton, Georgia.
+                    </p>
+                  </div>
                 </div>
 
                 <div className="space-y-5 pt-2 border-t border-zinc-800 text-sm">

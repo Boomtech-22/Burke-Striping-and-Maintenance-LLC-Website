@@ -24,12 +24,12 @@ export function HomePage({ onNavigate }: HomePageProps) {
         <div className="absolute inset-0">
           <ResilientImage
             src={IMAGES.heroLot}
-            alt="Freshly sealcoated commercial parking lot with crisp construction yellow and white pavement markings"
-            className="w-full h-full object-cover opacity-50"
+            alt="Freshly sealcoated commercial parking lot with crisp white pavement markings and the Burke Striping and Maintenance trailer"
+            className="w-full h-full object-cover opacity-60"
           />
           <div
             aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-r from-zinc-950 via-zinc-950/85 to-zinc-950/65"
+            className="absolute inset-0 bg-gradient-to-r from-zinc-950 via-zinc-950/80 to-zinc-950/50"
           />
         </div>
 
@@ -210,11 +210,11 @@ export function HomePage({ onNavigate }: HomePageProps) {
       <section className="py-16 sm:py-24 bg-white border-b border-zinc-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-stretch">
-            <div className="lg:col-span-6 rounded-lg overflow-hidden bg-zinc-900 min-h-[320px]">
+            <div className="lg:col-span-6 rounded-lg overflow-hidden bg-zinc-900 min-h-[340px] max-h-[540px]">
               <ResilientImage
-                src={IMAGES.crewEquipment}
-                alt="Burke Striping crew operating airless striping machinery on newly finished dark asphalt"
-                className="w-full h-full object-cover"
+                src={IMAGES.crewPortrait}
+                alt="Burke Striping and Maintenance, LLC team standing in front of their striped company trailer and airless striping machine"
+                className="w-full h-full object-cover object-top"
               />
             </div>
 

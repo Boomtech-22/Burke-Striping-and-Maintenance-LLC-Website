@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Maximize2, X, Check, ArrowRight } from 'lucide-react';
 import { GalleryItem, PageId } from '../types';
-import { GALLERY_ITEMS } from '../data/siteContent';
+import { GALLERY_ITEMS, BEFORE_AFTER_SEALCOAT } from '../data/siteContent';
 import { ResilientImage } from '../components/ResilientImage';
 import { EstimateBanner } from '../components/EstimateBanner';
 
@@ -58,16 +58,16 @@ export function ProjectsPage({ onNavigate }: ProjectsPageProps) {
               Pavement Striping, Sealcoating &amp; Repair Gallery
             </h1>
             <p className="text-base sm:text-lg text-zinc-300 leading-relaxed">
-              Sort through examples of our parking lot layouts, ADA compliance
-              markings, thermoplastic roadway lines, sealcoating finishes, and
-              flush surface patching.
+              Sort through real job-site examples of our parking lot layouts,
+              ADA compliance markings, thermoplastic roadway lines, sealcoating
+              finishes, and flush surface patching.
             </p>
           </div>
         </div>
       </section>
 
       {/* Filter Bar & Gallery Grid */}
-      <section className="py-14 sm:py-20 bg-zinc-50">
+      <section className="py-14 sm:py-20 bg-zinc-50 border-b border-zinc-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div
@@ -169,6 +169,57 @@ export function ProjectsPage({ onNavigate }: ProjectsPageProps) {
                 </div>
               </article>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Before & After Sealcoating Comparison */}
+      <section className="py-14 sm:py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div className="max-w-2xl space-y-2">
+            <p className="text-sm font-semibold text-zinc-600">
+              {BEFORE_AFTER_SEALCOAT.location}
+            </p>
+            <h2 className="font-display text-3xl font-bold text-zinc-900 tracking-tight">
+              {BEFORE_AFTER_SEALCOAT.title}
+            </h2>
+            <p className="text-base text-zinc-600 leading-relaxed">
+              {BEFORE_AFTER_SEALCOAT.description}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <figure className="bg-zinc-50 border border-zinc-200 rounded-lg overflow-hidden">
+              <div className="aspect-[3/4] max-h-[520px] w-full overflow-hidden bg-zinc-900">
+                <ResilientImage
+                  src={BEFORE_AFTER_SEALCOAT.beforeImage}
+                  alt={BEFORE_AFTER_SEALCOAT.beforeAlt}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <figcaption className="px-5 py-3.5 border-t border-zinc-200 flex items-center justify-between text-sm">
+                <span className="font-semibold text-zinc-900">Before</span>
+                <span className="text-zinc-600">
+                  Weathered, faded asphalt prior to sealcoating
+                </span>
+              </figcaption>
+            </figure>
+
+            <figure className="bg-zinc-50 border border-zinc-200 rounded-lg overflow-hidden">
+              <div className="aspect-[3/4] max-h-[520px] w-full overflow-hidden bg-zinc-900">
+                <ResilientImage
+                  src={BEFORE_AFTER_SEALCOAT.afterImage}
+                  alt={BEFORE_AFTER_SEALCOAT.afterAlt}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <figcaption className="px-5 py-3.5 border-t border-zinc-200 flex items-center justify-between text-sm">
+                <span className="font-semibold text-zinc-900">After</span>
+                <span className="text-zinc-600">
+                  Freshly sealcoated protective black finish
+                </span>
+              </figcaption>
+            </figure>
           </div>
         </div>
       </section>

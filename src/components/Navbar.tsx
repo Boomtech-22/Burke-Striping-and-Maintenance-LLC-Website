@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Menu, X, Phone } from 'lucide-react';
 import { PageId } from '../types';
-import { BUSINESS_INFO, NAV_ITEMS } from '../data/siteContent';
+import { BUSINESS_INFO, IMAGES, NAV_ITEMS } from '../data/siteContent';
 
 interface NavbarProps {
   currentPage: PageId;
@@ -33,13 +33,18 @@ export function Navbar({ currentPage, onNavigate }: NavbarProps) {
   return (
     <header className="sticky top-0 z-50 bg-zinc-950/95 backdrop-blur-sm border-b border-zinc-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 lg:h-20 flex items-center justify-between gap-8">
-        {/* Zone 1: Single clean text element wordmark */}
+        {/* Zone 1: Brand mark + single clean wordmark */}
         <button
           type="button"
           onClick={() => handleNavClick('home')}
-          className="font-display text-lg sm:text-xl font-bold tracking-tight text-white hover:text-yellow-400 transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-yellow-400 cursor-pointer"
+          className="inline-flex items-center gap-3 font-display text-lg sm:text-xl font-bold tracking-tight text-white hover:text-yellow-400 transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-yellow-400 cursor-pointer"
         >
-          {BUSINESS_INFO.shortName}
+          <img
+            src={IMAGES.logo}
+            alt="Burke Striping and Maintenance, LLC logo"
+            className="h-11 sm:h-12 w-11 sm:w-12 rounded object-cover bg-black border border-zinc-800 shrink-0"
+          />
+          <span>{BUSINESS_INFO.shortName}</span>
         </button>
 
         {/* Zone 2: Clean single-line text navigation links */}

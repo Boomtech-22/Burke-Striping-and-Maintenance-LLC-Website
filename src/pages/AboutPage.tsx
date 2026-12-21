@@ -103,12 +103,31 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
               </div>
             </div>
 
-            <div className="lg:col-span-6 rounded-lg overflow-hidden bg-zinc-900 min-h-[340px]">
-              <ResilientImage
-                src={IMAGES.crewEquipment}
-                alt="Burke Striping crew operating pavement striping machinery on freshly maintained asphalt"
-                className="w-full h-full object-cover"
-              />
+            <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <figure className="rounded-lg overflow-hidden bg-zinc-900 border border-zinc-200 flex flex-col">
+                <div className="aspect-[3/4] overflow-hidden">
+                  <ResilientImage
+                    src={IMAGES.crewPortrait}
+                    alt="Burke Striping and Maintenance, LLC crew standing by their company trailer and line striper"
+                    className="w-full h-full object-cover object-top"
+                  />
+                </div>
+                <figcaption className="px-4 py-3 bg-zinc-50 text-xs text-zinc-600">
+                  Our team &amp; airless striping rig · Broxton, GA
+                </figcaption>
+              </figure>
+              <figure className="rounded-lg overflow-hidden bg-zinc-900 border border-zinc-200 flex flex-col">
+                <div className="aspect-[3/4] overflow-hidden">
+                  <ResilientImage
+                    src={IMAGES.sealcoatTankPortrait}
+                    alt="Burke Sealcoating and Striping tank trailer for asphalt sealcoating, crack filling, and pavement markings"
+                    className="w-full h-full object-cover object-top"
+                  />
+                </div>
+                <figcaption className="px-4 py-3 bg-zinc-50 text-xs text-zinc-600">
+                  Burke Sealcoating &amp; Striping equipment trailer
+                </figcaption>
+              </figure>
             </div>
           </div>
         </div>
